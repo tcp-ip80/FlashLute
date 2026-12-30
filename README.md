@@ -56,7 +56,7 @@ NLTK has texts in English, French, German, Spanish, Italian, Portuguese, Dutch, 
 
 ## Bugs and suggestions
 
-Please open an [issue](https://github.com/tcp-ip80/FlashLute/issues), or write to tcp-ip_80@libero.it. It helps to know your operating system and the versions of Anki and Lute (in Lute: *About → Version and software info*). FlashLute has only been used on Linux so far, so reports from Windows and macOS are especially welcome.
+For questions and help, write in the [support thread on the Anki forum](https://forums.ankiweb.net/t/flashlute-two-way-sync-with-lute-support-thread/75374). For bugs and proposals about the code, you can also open an [issue](https://github.com/tcp-ip80/FlashLute/issues). My e-mail address is tcp-ip_80@libero.it. It helps to know your operating system and the versions of Anki and Lute (in Lute: *About → Version and software info*). FlashLute has only been used on Linux so far, so reports from Windows and macOS are especially welcome.
 
 ## For developers
 
