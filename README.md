@@ -2,6 +2,8 @@
 
 Two-way sync between Lute and Anki, with ever-changing example sentences.
 
+**Install it from [AnkiWeb](https://ankiweb.net/shared/info/903025565)**: the code is `903025565`.
+
 I created this add-on to combine [Lute](https://github.com/LuteOrg/lute-v3) and Anki, two excellent free-software tools for learning languages, and to improve on the **Massive-Context Cloze Deletion** (MCCD) study technique. As you use Lute and Anki, each updates the data in the other.
 
 If you know [LUTE to Anki importer](https://ankiweb.net/shared/info/731717372), the two add-ons have different aims. That one copies your terms from Lute into simple cards with the term and its translation, a good choice if you want cards that you can also study on your phone. FlashLute works in both directions: what you read in Lute counts in Anki, your answers in Anki change the status of the words in Lute, and the cards show sentences from your own texts, different at every review.
@@ -32,7 +34,7 @@ If you know [LUTE to Anki importer](https://ankiweb.net/shared/info/731717372), 
 ## Getting started
 
 1. Back up your Lute database: FlashLute changes the status of your words in it.
-2. Download `FlashLute.ankiaddon` from the [Releases page](https://github.com/tcp-ip80/FlashLute/releases/latest). In Anki, choose *Tools → Add-ons → Install from file*, then start Lute and restart Anki. Don't keep this copy together with one installed from AnkiWeb: Anki would run both.
+2. In Anki, choose *Tools → Add-ons → Get Add-ons* and enter the code `903025565`. Then start Lute and restart Anki. You can also install the file from the [Releases page](https://github.com/tcp-ip80/FlashLute/releases/latest) with *Install from file*, but then you don't get automatic updates. Don't keep both copies: Anki would run them together.
 3. FlashLute finds Lute's database by itself, tells you how many cards it is about to create and, if you agree, turns your words into cards in the decks *FlashLute::(language)*. If you prefer to do this later, choose *Tools → Sync with Lute* when you are ready.
 4. Study those decks as usual. Your answers are sent to Lute when you leave the review screen or close Anki.
 5. Read in Lute and mark the pages as read: from now on, they count as reviews. FlashLute syncs every time Anki starts, even if Lute is closed; to sync while Anki is open, choose *Tools → Sync with Lute*.
