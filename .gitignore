@@ -1,0 +1,7 @@
+# written by Anki and by the add-on
+meta.json
+user_files/
+__pycache__/
+
+# the built package
+*.ankiaddon

@@ -1,0 +1,5 @@
+- **luteDbPath**: full path of Lute's database (`lute.db`). You don't need to write it: start Lute, then choose *Tools → Sync with Lute*. If FlashLute can't find the file, it lets you choose it. If you move the file, empty this field (`""`), restart Anki and sync again. Always use the same database: the cards are tied to the words it contains.
+- **syncAtStartup**: if `true`, FlashLute syncs with Lute every time Anki starts. Before creating the first cards, it asks you. Lute does not need to be running.
+- **spoilersAllowed**: if `true`, example sentences can also come from pages you have opened in Lute but not marked as read yet.
+- **showLuteStatusOnButtons**: if `true`, above each answer button you see how that answer changes the status of the word in Lute.
+- **firstSyncOffered**: written by FlashLute, to offer the first sync only once. You don't need to change it.

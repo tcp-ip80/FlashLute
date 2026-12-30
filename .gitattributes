@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# not included in the package
+README.md export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
